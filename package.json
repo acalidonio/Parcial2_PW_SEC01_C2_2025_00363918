@@ -1,0 +1,20 @@
+{
+  "name": "parcial2_pw_sec01_c2_2025_00363918",
+  "version": "1.0.0",
+  "description": "Parte práctica del parcial 2",
+  "repository": {
+    "type": "git",
+    "url": "a"
+  },
+  "license": "ISC",
+  "author": "Andre Calidonio 00363918",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
